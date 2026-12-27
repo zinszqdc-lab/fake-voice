@@ -1,0 +1,7 @@
+{
+  "name": "Fake Mute & Deafen",
+  "description": "Os outros te veem mutado ou sem som, e o seu microfone e o seu fone continuam ligados. Atalhos: /fakemute e /fakedeafen.",
+  "authors": [{ "name": "Aero", "id": "0" }],
+  "main": "index.js",
+  "hash": "fe592f6337571ff63aa23f6a0b1979ddc86a29c10aecdf27b4bacf132d6b8d92"
+}
